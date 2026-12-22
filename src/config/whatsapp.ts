@@ -1,7 +1,7 @@
 
 export const PHONE_NUMBERS = {
   AI_ATTENDANT: '558195918796',
-  HUMAN_TEAM: '558181330331',
+  HUMAN_TEAM: '558195918796',
 };
 
 export type LeadIntent = 'simulator' | 'calculator' | 'plan' | 'diagnosis' | 'support';
@@ -51,7 +51,7 @@ export const buildWhatsappLink = ({
 // ---------------------------------------------------------------------------
 export const WHATSAPP_CONFIG = {
   phoneNumber: PHONE_NUMBERS.AI_ATTENDANT,
-  displayPhone: '(81) 98133-0331',
+  displayPhone: '(81) 99591-8796',
   contactEmail: '',
   businessHours: 'Segunda a Sexta, das 08h \u00e0s 19h (Atendimento r\u00e1pido)',
   averageResponseTime: 'Geralmente responde em menos de 5 minutos',
