@@ -37,7 +37,7 @@ const FAQS: FaqItem[] = [
   {
     question: 'Como faço para contratar?',
     answer:
-      'A contratação é simples: basta clicar no botão "QUERO ANUNCIAR" ou nos botões de simulação da página para iniciar uma conversa direta com nossa equipe comercial pelo WhatsApp oficial (81 8133-0331). Definiremos o tempo de exibição, a quantidade de veículos e receberemos seu material para inclusão na programação.',
+      'A contratação é simples: basta clicar no botão "QUERO ANUNCIAR" ou nos botões de simulação da página para iniciar uma conversa direta com nossa equipe comercial pelo WhatsApp oficial (81 99591-8796). Definiremos o tempo de exibição, a quantidade de veículos e receberemos seu material para inclusão na programação.',
   },
   {
     question: 'Como posso acompanhar a exibição do meu anúncio?',
