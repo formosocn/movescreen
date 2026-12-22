@@ -10,8 +10,8 @@ export const ASSETS = {
 
 export const CONTACTS = {
   // WhatsApp da equipe comercial: contratação, seleção de planos, dúvidas de preços e intenção de anunciar
-  commercialWhatsApp: '558181330331',
-  commercialPhoneFormatted: '(81) 8133-0331',
+  commercialWhatsApp: '558195918796',
+  commercialPhoneFormatted: '(81) 99591-8796',
 
   // WhatsApp de atendimento: suporte aos anunciantes atuais, rastreamento e dúvidas operacionais
   supportWhatsApp: '558195918796',
